@@ -2,9 +2,9 @@
 # This file is distributed under the GPL-3.0-or-later.
 msgid ""
 msgstr ""
-"Project-Id-Version: WooCommerce Square 5.5.2\n"
+"Project-Id-Version: WooCommerce Square 5.5.3\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/target-repo\n"
-"POT-Creation-Date: 2026-10-15 18:31:31+00:00\n"
+"POT-Creation-Date: 2026-11-04 14:56:59+00:00\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
@@ -424,8 +424,8 @@ msgid "Status"
 msgstr ""
 
 #: includes/Admin/Sync_Page.php:292 includes/Admin/Sync_Page.php:333
-#: includes/Handlers/Order.php:677 includes/Handlers/Products.php:1027
-#: includes/Handlers/Products.php:1225
+#: includes/Handlers/Order.php:677 includes/Handlers/Products.php:1028
+#: includes/Handlers/Products.php:1226
 msgid "Message"
 msgstr ""
 
@@ -491,7 +491,7 @@ msgstr ""
 msgid "Inventory tracking is disabled for this product"
 msgstr ""
 
-#: includes/Admin.php:162 includes/Handlers/Products.php:243
+#: includes/Admin.php:162 includes/Handlers/Products.php:244
 msgid "Synced with Square"
 msgstr ""
 
@@ -1797,7 +1797,7 @@ msgid "%1$s Refund in the amount of %2$s approved."
 msgstr ""
 
 #: includes/Framework/PaymentGateway/Payment_Gateway.php:2616
-#: includes/Gateway/Gift_Card.php:74 includes/Handlers/Products.php:928
+#: includes/Gateway/Gift_Card.php:74 includes/Handlers/Products.php:929
 msgid "Square Gift Card"
 msgstr ""
 
@@ -2719,33 +2719,33 @@ msgid ""
 "Please remove the Square discount code to use another payment method."
 msgstr ""
 
-#: includes/Handlers/Background_Job.php:284
+#: includes/Handlers/Background_Job.php:287
 msgid "Sync failed. Please try again"
 msgstr ""
 
-#: includes/Handlers/Background_Job.php:285
+#: includes/Handlers/Background_Job.php:288
 msgid ""
 "A sync stopped responding and was stopped automatically. Product data may "
 "be out of date, please start a new sync."
 msgstr ""
 
-#: includes/Handlers/Background_Job.php:320
+#: includes/Handlers/Background_Job.php:323
 msgid "Clear Square Sync"
 msgstr ""
 
-#: includes/Handlers/Background_Job.php:321
+#: includes/Handlers/Background_Job.php:324
 msgid "Clear"
 msgstr ""
 
-#: includes/Handlers/Background_Job.php:322
+#: includes/Handlers/Background_Job.php:325
 msgid "This tool will clear any ongoing Square product syncs."
 msgstr ""
 
-#: includes/Handlers/Background_Job.php:372
+#: includes/Handlers/Background_Job.php:375
 msgid "Success! You can now sync your products."
 msgstr ""
 
-#: includes/Handlers/Background_Job.php:579
+#: includes/Handlers/Background_Job.php:591
 msgid "Sync job stalled and was automatically marked as failed."
 msgstr ""
 
@@ -2769,22 +2769,22 @@ msgstr ""
 msgid "Disconnect from Square"
 msgstr ""
 
-#: includes/Handlers/Order.php:665 includes/Handlers/Products.php:1012
-#: includes/Handlers/Products.php:1197
+#: includes/Handlers/Order.php:665 includes/Handlers/Products.php:1013
+#: includes/Handlers/Products.php:1198
 msgid "Sender's name"
 msgstr ""
 
-#: includes/Handlers/Order.php:669 includes/Handlers/Products.php:1017
-#: includes/Handlers/Products.php:1204
+#: includes/Handlers/Order.php:669 includes/Handlers/Products.php:1018
+#: includes/Handlers/Products.php:1205
 msgid "Recipient's email"
 msgstr ""
 
-#: includes/Handlers/Order.php:673 includes/Handlers/Products.php:1022
-#: includes/Handlers/Products.php:1218
+#: includes/Handlers/Order.php:673 includes/Handlers/Products.php:1023
+#: includes/Handlers/Products.php:1219
 msgid "Recipient's name"
 msgstr ""
 
-#: includes/Handlers/Order.php:681 includes/Handlers/Products.php:1211
+#: includes/Handlers/Order.php:681 includes/Handlers/Products.php:1212
 msgid "Gift card number"
 msgstr ""
 
@@ -2864,54 +2864,54 @@ msgid ""
 "account."
 msgstr ""
 
-#: includes/Handlers/Products.php:217
+#: includes/Handlers/Products.php:218
 msgid "Square Onboarding Setup Wizard"
 msgstr ""
 
-#: includes/Handlers/Products.php:218
+#: includes/Handlers/Products.php:219
 msgid ""
 "If you need to access the Square onboarding setup wizard again, please "
 "click on the button below."
 msgstr ""
 
-#: includes/Handlers/Products.php:219
+#: includes/Handlers/Products.php:220
 msgid "Setup wizard"
 msgstr ""
 
-#: includes/Handlers/Products.php:326
+#: includes/Handlers/Products.php:327
 msgid "Update product data with Square data"
 msgstr ""
 
-#: includes/Handlers/Products.php:326
+#: includes/Handlers/Products.php:327
 msgid "Send product data to Square"
 msgstr ""
 
-#: includes/Handlers/Products.php:331 includes/Handlers/Products.php:816
-#: includes/Handlers/Products.php:850 includes/Handlers/Products.php:861
+#: includes/Handlers/Products.php:332 includes/Handlers/Products.php:817
+#: includes/Handlers/Products.php:851 includes/Handlers/Products.php:862
 msgid "Sync with Square"
 msgstr ""
 
-#: includes/Handlers/Products.php:367
+#: includes/Handlers/Products.php:368
 msgid "Sync with Square?"
 msgstr ""
 
-#: includes/Handlers/Products.php:371
+#: includes/Handlers/Products.php:372
 msgid "No change"
 msgstr ""
 
-#: includes/Handlers/Products.php:373
+#: includes/Handlers/Products.php:374
 msgid "No"
 msgstr ""
 
-#: includes/Handlers/Products.php:374
+#: includes/Handlers/Products.php:375
 msgid "Yes"
 msgstr ""
 
-#: includes/Handlers/Products.php:380
+#: includes/Handlers/Products.php:381
 msgid "This product"
 msgstr ""
 
-#: includes/Handlers/Products.php:746
+#: includes/Handlers/Products.php:747
 #. translators: Placeholder: %1$s - date (localized), %2$s - time (localized),
 #. %3$s - opening <a> HTML link tag, %4$s closing </a> HTML link tag
 msgid ""
@@ -2920,65 +2920,65 @@ msgid ""
 "records%4$s."
 msgstr ""
 
-#: includes/Handlers/Products.php:929
+#: includes/Handlers/Products.php:930
 msgid ""
 "Square Gift cards are virtual products that can be purchased by customers "
 "and gifted to one or more recipients. Gift card code holders can redeem and "
 "use them as store credit."
 msgstr ""
 
-#: includes/Handlers/Products.php:1002
+#: includes/Handlers/Products.php:1003
 msgid "Buy a new gift card"
 msgstr ""
 
-#: includes/Handlers/Products.php:1007
+#: includes/Handlers/Products.php:1008
 msgid "Add value to an existing gift card"
 msgstr ""
 
-#: includes/Handlers/Products.php:1033
+#: includes/Handlers/Products.php:1034
 msgid "Enter the Gift Card number"
 msgstr ""
 
-#: includes/Handlers/Products.php:1034
+#: includes/Handlers/Products.php:1035
 msgid "Gift Card number"
 msgstr ""
 
-#: includes/Handlers/Products.php:1115
+#: includes/Handlers/Products.php:1116
 msgid "Sorry, this coupon is not applicable to gift card products."
 msgstr ""
 
-#: includes/Handlers/Products.php:1170
+#: includes/Handlers/Products.php:1171
 msgid "The gift card number field is empty."
 msgstr ""
 
-#: includes/Handlers/Products.php:1178
+#: includes/Handlers/Products.php:1179
 msgid "The gift card number is either invalid or does not exist."
 msgstr ""
 
-#: includes/Handlers/Products.php:1262
+#: includes/Handlers/Products.php:1263
 msgid "Placeholder"
 msgstr ""
 
-#: includes/Handlers/Products.php:1335
+#: includes/Handlers/Products.php:1336
 msgid "You can only add 1 gift card product to your cart per order."
 msgstr ""
 
-#: includes/Handlers/Products.php:1337
+#: includes/Handlers/Products.php:1338
 msgid "View cart"
 msgstr ""
 
-#: includes/Handlers/Products.php:1426
+#: includes/Handlers/Products.php:1427
 msgid "Buy Gift Card"
 msgstr ""
 
-#: includes/Handlers/Sync.php:288
+#: includes/Handlers/Sync.php:290
 #. translators: Placeholder: %d number of products processed
 msgid "Updated data for %d product."
 msgid_plural "Updated data for %d products."
 msgstr[0] ""
 msgstr[1] ""
 
-#: includes/Handlers/Sync.php:436
+#: includes/Handlers/Sync.php:445
 msgid ""
 "Please do not close or navigate away from this page as the product import "
 "job is in progress. This page may load several times during the course of "
